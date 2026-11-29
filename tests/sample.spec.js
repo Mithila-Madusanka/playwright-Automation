@@ -8,7 +8,7 @@ const loginData = require('../test-data/loginData.json');
 
 test.describe.serial('Login Flow check', () => {
 
-    test.only('Verify successful login @smoke', async ({ page }) => {
+    test('Verify successful login @smoke', async ({ page }) => {
 
         const loginPage = new LoginPage(page);
 
