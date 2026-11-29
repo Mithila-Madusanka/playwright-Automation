@@ -1,18 +1,24 @@
 const { test } = require('@playwright/test');
 const LoginPage = require('../pages/LoginPage');
 const loginData = require('../test-data/loginData.json');
+//import dotenv from 'dotenv';
+//dotenv.config()
+
 
 
 test.describe.serial('Login Flow check', () => {
 
-    test('Verify successful login @smoke', async ({ page }) => {
+    test.only('Verify successful login @smoke', async ({ page }) => {
 
         const loginPage = new LoginPage(page);
 
         await loginPage.navigate();
-        // await page.pause()
+        await page.pause()
+        // await page.goto('/')
 
-        await loginPage.login(loginData.validUser.username, loginData.validUser.password);
+        await loginPage.login(process.env.USER_NAME, process.env.PASSWORD);
+        console.log(process.env.PASSWORD)
+        console.log(process.env.USER_NAME)
 
         await loginPage.verifyDashboard();
 

@@ -4,9 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "test": "npx playwright test",
-  "test:smoke": "npx playwright test --grep @smoke --project chromium",
-  "test:regression": "npx playwright test --grep @regression --project chromium"
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test --grep @smoke --project chromium",
+    "test:regression": "npx playwright test --grep @regression --project chromium",
+
+
   },
   "keywords": [],
   "author": "",
@@ -14,6 +16,10 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.6",
+    "cross-env": "^10.1.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
   }
 }
