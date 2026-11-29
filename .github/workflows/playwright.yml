@@ -28,7 +28,7 @@ jobs:
         run: npx playwright install --with-deps chromium
 
       - name: Run Smoke Tests
-        run: npm run test:regression
+        run: npm run test:smoke
 
       - name: Upload Playwright Report
         if: always()
