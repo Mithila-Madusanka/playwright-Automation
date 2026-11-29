@@ -18,7 +18,33 @@ test.describe.serial('Login Flow check', () => {
 
     });
 
-    test('Verify invalid login @regression', async ({ page }) => {
+    test('Verify invalid login @smoke', async ({ page }) => {
+
+        const loginPage = new LoginPage(page);
+
+        await loginPage.navigate();
+        //await page.pause()
+
+        await loginPage.login(loginData.invalidUser.username, loginData.invalidUser.password);
+
+        await loginPage.verifyInvalidLogin()
+
+    });
+
+    test('Verify invalid login @smoke', async ({ page }) => {
+
+        const loginPage = new LoginPage(page);
+
+        await loginPage.navigate();
+        //await page.pause()
+
+        await loginPage.login(loginData.invalidUser.username, loginData.invalidUser.password);
+
+        await loginPage.verifyInvalidLogin()
+
+    });
+
+    test('Verify invalid login @smoke', async ({ page }) => {
 
         const loginPage = new LoginPage(page);
 
