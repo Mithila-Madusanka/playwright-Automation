@@ -18,7 +18,7 @@ test.describe.serial('Login Flow check', () => {
 
     });
 
-    test('Verify invalid login @smoke', async ({ page }) => {
+    test('Verify invalid login1 @smoke', async ({ page }) => {
 
         const loginPage = new LoginPage(page);
 
@@ -31,7 +31,7 @@ test.describe.serial('Login Flow check', () => {
 
     });
 
-    test('Verify invalid login @smoke', async ({ page }) => {
+    test('Verify invalid login2 @smoke', async ({ page }) => {
 
         const loginPage = new LoginPage(page);
 
@@ -44,7 +44,7 @@ test.describe.serial('Login Flow check', () => {
 
     });
 
-    test('Verify invalid login @smoke', async ({ page }) => {
+    test('Verify invalid login3 @smoke', async ({ page }) => {
 
         const loginPage = new LoginPage(page);
 
